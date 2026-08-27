@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Videoline%20Landing.dc.html" }
+  ]
+}
